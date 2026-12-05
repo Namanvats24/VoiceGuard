@@ -1,0 +1,13 @@
+test_disclosure (test_engine.Tests.test_disclosure) ... ok
+test_escalation (test_engine.Tests.test_escalation) ... ok
+test_retry (test_engine.Tests.test_retry) ... ok
+test_rules (test_engine.Tests.test_rules) ... ok
+test_split (test_engine.Tests.test_split) ... ok
+test_http (test_http.HTTPTests.test_http) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.567s
+
+OK
+Linux-6.18.64-x86_64-with-glibc2.41 3.13.5
+1000 events: 1075.0/s; p50 0.698 ms; p95 1.545 ms; p99 4.097 ms
