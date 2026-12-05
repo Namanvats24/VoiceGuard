@@ -12,10 +12,9 @@
 
 **GitHub Repository:** https://github.com/Namanvats24/VoiceGuard
 
-**Final Commit SHA:** 871dd4449a493bb7a204529f96513f236040d969
+**Reference Commit SHA:** 871dd4449a493bb7a204529f96513f236040d969
 
-**Frozen Commit URL:** https://github.com/Namanvats24/VoiceGuard/commit/871dd4449a493bb7a204529f96513f236040d969
-
+**Reference Commit URL:** https://github.com/Namanvats24/VoiceGuard/commit/871dd4449a493bb7a204529f96513f236040d969
 
 ## 1. Problem Definition
 
