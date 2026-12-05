@@ -1,10 +1,14 @@
 # Problem 4 – AI Voice Agent Safety & Invariant Verification
 
-**Project Name:** VoiceGuard  
-**Candidate Name:** Naman Vats  
-**Institution & Roll Identifier:** VIT Bhopal University | 23BCE11240  
-**GitHub Repository Link:** https://github.com/Namanvats24/VoiceGuard  
-**Target Commit Hash:** To be provided with the final frozen repository submission.
+**Candidate Name:** Naman Vats
+**Registration Number:** 23BCE11240
+**University:** VIT Bhopal University
+**Selected Problem:** Problem 4 – AI Voice Agent Safety & Invariant Verification
+**Project Name:** VoiceGuard
+**GitHub Repository:** https://github.com/Namanvats24/VoiceGuard
+**Final Commit SHA:** 871dd4449a493bb7a204529f96513f236040d969
+**Frozen Commit URL:** https://github.com/Namanvats24/VoiceGuard/commit/871dd4449a493bb7a204529f96513f236040d969
+
 
 ## 1. Problem Definition
 
